@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "climweb-nextcloud-ingest"
+version = "0.1.0"
+description = "Push PDF bulletins from Nextcloud into ClimWeb Product pages"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

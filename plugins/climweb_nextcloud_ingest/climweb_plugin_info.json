@@ -1,0 +1,6 @@
+{
+  "name": "Nextcloud Ingest",
+  "version": "0.1.0",
+  "description": "API endpoint that lets Nextcloud push PDF bulletins into ClimWeb Product pages.",
+  "django_apps": ["climweb_nextcloud_ingest"]
+}
